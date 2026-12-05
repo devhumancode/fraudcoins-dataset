@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:27:19.902Z",
+  "generatedAt": "2026-12-05T05:22:03.128Z",
   "thresholdPct": 50,
   "minMarketCap": 50000000,
   "tiers": [
@@ -45,13 +45,13 @@
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 1,
-      "rawTop10Pct": 29.7,
+      "rawTop10Pct": 29.5,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 1,
       "holdersSampled": 95,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:14:56.591Z"
+      "sampledAt": "2026-12-05T05:18:53.055Z"
     },
     "shiba-inu": {
       "chain": "eth",
@@ -69,24 +69,24 @@
       "excludedFromTop10": 8,
       "holdersSampled": 67,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:14:59.260Z"
+      "sampledAt": "2026-12-05T05:18:55.373Z"
     },
     "world-liberty-financial": {
       "chain": "eth",
       "address": "0xda5e1988097297dcdc1f90d4dfe7909e847cbef6",
       "source": "blockscout",
       "supplyCoverage": 1,
-      "top10Pct": 85.1,
+      "top10Pct": 84.6,
       "flagged": false,
       "neverFlag": true,
       "contractsInTop10": 4,
-      "rawTop10Pct": 85.6,
+      "rawTop10Pct": 86.1,
       "tier": "daily",
       "flagThreshold": 50,
-      "excludedFromTop10": 1,
-      "holdersSampled": 79,
+      "excludedFromTop10": 3,
+      "holdersSampled": 72,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:15:36.425Z"
+      "sampledAt": "2026-12-05T05:19:08.993Z"
     },
     "memecore": {
       "chain": "bsc",
@@ -121,7 +121,7 @@
       "source": "blockscout",
       "partialSupply": true,
       "supplyCoverage": 1,
-      "top10Pct": 26.5,
+      "top10Pct": 26.2,
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 2,
@@ -129,9 +129,9 @@
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 5,
-      "holdersSampled": 70,
+      "holdersSampled": 67,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:15:05.632Z"
+      "sampledAt": "2026-12-05T05:18:58.400Z"
     },
     "sky": {
       "chain": "eth",
@@ -146,26 +146,26 @@
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 4,
-      "holdersSampled": 59,
+      "holdersSampled": 58,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:15:52.116Z"
+      "sampledAt": "2026-12-05T05:19:15.705Z"
     },
     "aave": {
       "chain": "eth",
       "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
       "source": "blockscout",
       "supplyCoverage": 1,
-      "top10Pct": 29.4,
+      "top10Pct": 21.3,
       "flagged": false,
       "neverFlag": false,
-      "contractsInTop10": 4,
-      "rawTop10Pct": 43.5,
+      "contractsInTop10": 3,
+      "rawTop10Pct": 43.9,
       "tier": "daily",
       "flagThreshold": 50,
-      "excludedFromTop10": 1,
-      "holdersSampled": 83,
+      "excludedFromTop10": 5,
+      "holdersSampled": 74,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:15:27.106Z"
+      "sampledAt": "2026-12-05T05:19:02.095Z"
     },
     "worldcoin-wld": {
       "chain": "eth",
@@ -182,24 +182,24 @@
       "excludedFromTop10": 5,
       "holdersSampled": 84,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:16:05.457Z"
+      "sampledAt": "2026-12-05T05:19:24.020Z"
     },
     "morpho": {
       "chain": "eth",
       "address": "0x58d97b57bb95320f9a05dc918aef65434969c2b2",
       "source": "blockscout",
       "supplyCoverage": 1,
-      "top10Pct": 58,
+      "top10Pct": 23.7,
       "flagged": false,
       "neverFlag": true,
-      "contractsInTop10": 5,
-      "rawTop10Pct": 59.3,
+      "contractsInTop10": 4,
+      "rawTop10Pct": 59,
       "tier": "daily",
       "flagThreshold": 50,
-      "excludedFromTop10": 1,
-      "holdersSampled": 95,
+      "excludedFromTop10": 3,
+      "holdersSampled": 92,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:15:41.718Z"
+      "sampledAt": "2026-12-05T05:19:10.804Z"
     },
     "internet-computer": {
       "chain": "eth",
@@ -207,17 +207,17 @@
       "source": "blockscout",
       "partialSupply": true,
       "supplyCoverage": 0,
-      "top10Pct": 27.1,
+      "top10Pct": 26.9,
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 1,
-      "rawTop10Pct": 31.8,
+      "rawTop10Pct": 33,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 1,
       "holdersSampled": 98,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:16:03.151Z"
+      "sampledAt": "2026-12-05T05:19:22.000Z"
     },
     "pepe": {
       "chain": "eth",
@@ -228,13 +228,13 @@
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 0,
-      "rawTop10Pct": 37.2,
+      "rawTop10Pct": 37.4,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 6,
       "holdersSampled": 61,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:16:01.151Z"
+      "sampledAt": "2026-12-05T05:19:19.846Z"
     },
     "stable-2": {
       "chain": "bsc",
@@ -266,24 +266,24 @@
       "excludedFromTop10": 0,
       "holdersSampled": 87,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:23:21.842Z"
+      "sampledAt": "2026-12-05T05:21:59.092Z"
     },
     "polygon-ecosystem-token": {
       "chain": "eth",
       "address": "0x455e53cbb86018ac2b8092fdcd39d8444affc3f6",
       "source": "blockscout",
       "supplyCoverage": 1.01,
-      "top10Pct": 12.6,
+      "top10Pct": 12.7,
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 2,
-      "rawTop10Pct": 80.4,
+      "rawTop10Pct": 80.5,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 4,
       "holdersSampled": 70,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:16:12.266Z"
+      "sampledAt": "2026-12-05T05:19:25.736Z"
     },
     "audiera": {
       "chain": "bsc",
@@ -315,17 +315,17 @@
       "address": "0x57e114b691db790c35207b2e685d4a43181e6061",
       "source": "blockscout",
       "supplyCoverage": 1,
-      "top10Pct": 40.4,
+      "top10Pct": 40.5,
       "flagged": false,
       "neverFlag": true,
       "contractsInTop10": 1,
-      "rawTop10Pct": 59,
+      "rawTop10Pct": 59.1,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 4,
       "holdersSampled": 78,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:15:56.095Z"
+      "sampledAt": "2026-12-05T05:19:18.115Z"
     },
     "render-token": {
       "chain": "eth",
@@ -340,9 +340,9 @@
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 5,
-      "holdersSampled": 84,
+      "holdersSampled": 85,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:16:24.964Z"
+      "sampledAt": "2026-12-05T05:19:28.992Z"
     },
     "bianrensheng": {
       "chain": "bsc",
@@ -380,17 +380,17 @@
       "source": "blockscout",
       "partialSupply": true,
       "supplyCoverage": 0.03,
-      "top10Pct": 15.3,
+      "top10Pct": 15.2,
       "flagged": false,
       "neverFlag": true,
       "contractsInTop10": 0,
-      "rawTop10Pct": 61.7,
+      "rawTop10Pct": 61.4,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 6,
-      "holdersSampled": 75,
+      "holdersSampled": 74,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:16:27.594Z"
+      "sampledAt": "2026-12-05T05:19:30.808Z"
     },
     "lighter": {
       "chain": "eth",
@@ -401,13 +401,13 @@
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 0,
-      "rawTop10Pct": 62.5,
+      "rawTop10Pct": 62.6,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 2,
-      "holdersSampled": 93,
+      "holdersSampled": 92,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:16:16.069Z"
+      "sampledAt": "2026-12-05T05:19:27.305Z"
     },
     "venice-token": {
       "chain": "base",
@@ -452,9 +452,9 @@
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 3,
-      "holdersSampled": 79,
+      "holdersSampled": 77,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:16:35.645Z"
+      "sampledAt": "2026-12-05T05:19:34.669Z"
     },
     "virtual-protocol": {
       "chain": "eth",
@@ -469,9 +469,9 @@
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 4,
-      "holdersSampled": 84,
+      "holdersSampled": 83,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:16:49.436Z"
+      "sampledAt": "2026-12-05T05:19:38.228Z"
     },
     "hastra-prime": {
       "chain": "eth",
@@ -489,51 +489,51 @@
       "source": "blockscout",
       "partialSupply": true,
       "supplyCoverage": 0,
-      "top10Pct": 42.5,
+      "top10Pct": 42.4,
       "flagged": false,
       "neverFlag": true,
       "contractsInTop10": 0,
-      "rawTop10Pct": 42.5,
+      "rawTop10Pct": 42.4,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 0,
       "holdersSampled": 98,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:16:29.592Z"
+      "sampledAt": "2026-12-05T05:19:32.750Z"
     },
     "fetch-ai": {
       "chain": "eth",
       "address": "0xaea46a60368a7bd060eec7df8cba43b7ef41ad85",
       "source": "blockscout",
       "supplyCoverage": 1,
-      "top10Pct": 42,
+      "top10Pct": 42.1,
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 3,
-      "rawTop10Pct": 45,
+      "rawTop10Pct": 45.2,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 2,
-      "holdersSampled": 60,
+      "holdersSampled": 61,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:16:58.610Z"
+      "sampledAt": "2026-12-05T05:19:42.974Z"
     },
     "spx6900": {
       "chain": "eth",
       "address": "0xe0f63a424a4439cbe457d80e4f4b51ad25b2c56c",
       "source": "blockscout",
       "supplyCoverage": 1.07,
-      "top10Pct": 12.7,
+      "top10Pct": 12.8,
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 0,
-      "rawTop10Pct": 31.4,
+      "rawTop10Pct": 31.5,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 6,
-      "holdersSampled": 83,
+      "holdersSampled": 82,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:16:38.102Z"
+      "sampledAt": "2026-12-05T05:19:36.290Z"
     },
     "lido-dao": {
       "chain": "eth",
@@ -548,9 +548,9 @@
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 7,
-      "holdersSampled": 70,
+      "holdersSampled": 71,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:17:06.735Z"
+      "sampledAt": "2026-12-05T05:19:47.287Z"
     },
     "bonk": {
       "chain": "eth",
@@ -558,17 +558,17 @@
       "source": "blockscout",
       "partialSupply": true,
       "supplyCoverage": 0,
-      "top10Pct": 18.6,
+      "top10Pct": 18.5,
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 3,
-      "rawTop10Pct": 24.5,
+      "rawTop10Pct": 24.7,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 3,
       "holdersSampled": 95,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:17:15.490Z"
+      "sampledAt": "2026-12-05T05:19:50.692Z"
     },
     "kite-2": {
       "chain": "eth",
@@ -585,41 +585,41 @@
       "excludedFromTop10": 1,
       "holdersSampled": 97,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:22:28.890Z"
+      "sampledAt": "2026-12-05T05:21:44.344Z"
     },
     "layerzero": {
       "chain": "eth",
       "address": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
       "source": "blockscout",
       "supplyCoverage": 0.73,
-      "top10Pct": 32.4,
+      "top10Pct": 32.6,
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 3,
-      "rawTop10Pct": 35.6,
+      "rawTop10Pct": 35.8,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 1,
-      "holdersSampled": 90,
+      "holdersSampled": 91,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:16:53.124Z"
+      "sampledAt": "2026-12-05T05:19:40.121Z"
     },
     "olympus": {
       "chain": "eth",
       "address": "0x64aa3364f17a4d01c6f1751fd97c2bd3d7e7f1d5",
       "source": "blockscout",
       "supplyCoverage": 1,
-      "top10Pct": 25.1,
+      "top10Pct": 25.2,
       "flagged": false,
       "neverFlag": false,
-      "contractsInTop10": 4,
+      "contractsInTop10": 5,
       "rawTop10Pct": 99.1,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 4,
       "holdersSampled": 93,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:17:00.700Z"
+      "sampledAt": "2026-12-05T05:19:44.830Z"
     },
     "bittorrent": {
       "chain": "eth",
@@ -630,14 +630,14 @@
       "top10Pct": 0.6,
       "flagged": false,
       "neverFlag": true,
-      "contractsInTop10": 2,
+      "contractsInTop10": 3,
       "rawTop10Pct": 96.8,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 2,
       "holdersSampled": 97,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:17:13.819Z"
+      "sampledAt": "2026-12-05T05:19:49.030Z"
     },
     "antfun": {
       "chain": "bsc",
@@ -670,7 +670,7 @@
       "excludedFromTop10": 2,
       "holdersSampled": 97,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:17:17.146Z"
+      "sampledAt": "2026-12-05T05:19:52.358Z"
     },
     "reallink": {
       "chain": "bsc",
@@ -691,13 +691,13 @@
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 1,
-      "rawTop10Pct": 46.4,
+      "rawTop10Pct": 46.2,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 2,
-      "holdersSampled": 73,
+      "holdersSampled": 72,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:17:32.798Z"
+      "sampledAt": "2026-12-05T05:19:59.769Z"
     },
     "unibase": {
       "chain": "eth",
@@ -714,7 +714,7 @@
       "excludedFromTop10": 2,
       "holdersSampled": 90,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:22:23.055Z"
+      "sampledAt": "2026-12-05T05:21:40.654Z"
     },
     "peanut-2-2": {
       "chain": "bsc",
@@ -731,7 +731,7 @@
       "address": "0x4200000000000000000000000000000000000042",
       "source": "blockscout",
       "supplyCoverage": 1,
-      "top10Pct": 45.4,
+      "top10Pct": 45.3,
       "flagged": false,
       "neverFlag": true,
       "contractsInTop10": 4,
@@ -739,9 +739,9 @@
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 4,
-      "holdersSampled": 82,
+      "holdersSampled": 81,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:17:45.619Z"
+      "sampledAt": "2026-12-05T05:20:07.463Z"
     },
     "velvet": {
       "chain": "bsc",
@@ -786,7 +786,7 @@
       "excludedFromTop10": 7,
       "holdersSampled": 69,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:17:26.654Z"
+      "sampledAt": "2026-12-05T05:19:57.033Z"
     },
     "ultima": {
       "chain": "bsc",
@@ -858,20 +858,20 @@
       "flagged": false,
       "neverFlag": true,
       "contractsInTop10": 1,
-      "rawTop10Pct": 71.8,
+      "rawTop10Pct": 71.2,
       "tier": "daily",
       "flagThreshold": 50,
-      "excludedFromTop10": 6,
-      "holdersSampled": 77,
+      "excludedFromTop10": 4,
+      "holdersSampled": 76,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:18:11.189Z"
+      "sampledAt": "2026-12-05T05:20:17.598Z"
     },
     "ethereum-name-service": {
       "chain": "eth",
       "address": "0xc18360217d8f7ab5e7c516566761ea12ce7f9d72",
       "source": "blockscout",
       "supplyCoverage": 1,
-      "top10Pct": 23.3,
+      "top10Pct": 23.4,
       "flagged": false,
       "neverFlag": true,
       "contractsInTop10": 3,
@@ -879,9 +879,9 @@
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 6,
-      "holdersSampled": 74,
+      "holdersSampled": 72,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:17:21.796Z"
+      "sampledAt": "2026-12-05T05:19:54.560Z"
     },
     "the-graph": {
       "chain": "eth",
@@ -898,7 +898,7 @@
       "excludedFromTop10": 4,
       "holdersSampled": 65,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:17:56.273Z"
+      "sampledAt": "2026-12-05T05:20:14.652Z"
     },
     "wefi": {
       "chain": "bsc",
@@ -925,7 +925,7 @@
       "excludedFromTop10": 0,
       "holdersSampled": 89,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:22:26.754Z"
+      "sampledAt": "2026-12-05T05:21:42.495Z"
     },
     "telcoin": {
       "chain": "eth",
@@ -957,34 +957,34 @@
       "address": "0xc00e94cb662c3520282e6f5717214004a7f26888",
       "source": "blockscout",
       "supplyCoverage": 1,
-      "top10Pct": 46.9,
+      "top10Pct": 38.9,
       "flagged": false,
       "neverFlag": false,
-      "contractsInTop10": 4,
-      "rawTop10Pct": 50.7,
+      "contractsInTop10": 2,
+      "rawTop10Pct": 44.8,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 4,
-      "holdersSampled": 70,
+      "holdersSampled": 69,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:17:50.765Z"
+      "sampledAt": "2026-12-05T05:20:11.579Z"
     },
     "eigenlayer": {
       "chain": "eth",
       "address": "0xec53bf9167f50cdeb3ae105f56099aaab9061f83",
       "source": "blockscout",
       "supplyCoverage": 1,
-      "top10Pct": 27.5,
+      "top10Pct": 27.6,
       "flagged": false,
       "neverFlag": false,
-      "contractsInTop10": 7,
-      "rawTop10Pct": 41.2,
+      "contractsInTop10": 6,
+      "rawTop10Pct": 41.3,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 5,
       "holdersSampled": 82,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:18:24.073Z"
+      "sampledAt": "2026-12-05T05:20:22.394Z"
     },
     "chiliz": {
       "chain": "eth",
@@ -995,30 +995,30 @@
       "flagged": false,
       "neverFlag": true,
       "contractsInTop10": 2,
-      "rawTop10Pct": 70.5,
+      "rawTop10Pct": 70.4,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 5,
       "holdersSampled": 66,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:18:53.851Z"
+      "sampledAt": "2026-12-05T05:20:34.708Z"
     },
     "axie-infinity": {
       "chain": "eth",
       "address": "0xbb0e17ef65f82ab018d8edd776e8dd940327b28b",
       "source": "blockscout",
       "supplyCoverage": 1,
-      "top10Pct": 51.7,
+      "top10Pct": 51.8,
       "flagged": false,
       "neverFlag": true,
       "contractsInTop10": 5,
-      "rawTop10Pct": 86.9,
+      "rawTop10Pct": 87,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 4,
-      "holdersSampled": 58,
+      "holdersSampled": 56,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:21:58.884Z"
+      "sampledAt": "2026-12-05T05:21:32.562Z"
     },
     "build-on": {
       "chain": "bsc",
@@ -1050,7 +1050,7 @@
       "excludedFromTop10": 0,
       "holdersSampled": 97,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:18:18.135Z"
+      "sampledAt": "2026-12-05T05:20:20.263Z"
     },
     "lido-earn-eth": {
       "chain": "eth",
@@ -1115,7 +1115,7 @@
       "address": "0xa2cd3d43c775978a96bdbf12d733d5a1ed94fb18",
       "source": "blockscout",
       "supplyCoverage": 1.29,
-      "top10Pct": 22.3,
+      "top10Pct": 22.2,
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 0,
@@ -1123,26 +1123,26 @@
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 6,
-      "holdersSampled": 67,
+      "holdersSampled": 70,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:19:12.697Z"
+      "sampledAt": "2026-12-05T05:20:40.914Z"
     },
     "decentraland": {
       "chain": "eth",
       "address": "0x0f5d2fb29fb7d3cfee444a200298f468908cc942",
       "source": "blockscout",
       "supplyCoverage": 1,
-      "top10Pct": 29.8,
+      "top10Pct": 29.9,
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 3,
-      "rawTop10Pct": 45.8,
+      "rawTop10Pct": 45.9,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 6,
-      "holdersSampled": 61,
+      "holdersSampled": 60,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:18:57.788Z"
+      "sampledAt": "2026-12-05T05:20:37.791Z"
     },
     "rif-token": {
       "chain": "eth",
@@ -1177,58 +1177,58 @@
       "excludedFromTop10": 3,
       "holdersSampled": 81,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:18:31.426Z"
+      "sampledAt": "2026-12-05T05:20:26.101Z"
     },
     "the-sandbox": {
       "chain": "eth",
       "address": "0x3845badade8e6dff049820680d1f14bd3903a5d0",
       "source": "blockscout",
       "supplyCoverage": 1,
-      "top10Pct": 43.8,
+      "top10Pct": 43.7,
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 1,
-      "rawTop10Pct": 61.8,
+      "rawTop10Pct": 61.6,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 7,
       "holdersSampled": 54,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:19:55.406Z"
+      "sampledAt": "2026-12-05T05:20:58.703Z"
     },
     "derive": {
       "chain": "eth",
       "address": "0xb1d1eae60eea9525032a6dcb4c1ce336a1de71be",
       "source": "blockscout",
-      "supplyCoverage": 0.8,
-      "top10Pct": 78.6,
+      "supplyCoverage": 0.79,
+      "top10Pct": 77.8,
       "flagged": false,
       "neverFlag": true,
       "contractsInTop10": 4,
-      "rawTop10Pct": 78.7,
+      "rawTop10Pct": 78,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 1,
-      "holdersSampled": 90,
+      "holdersSampled": 91,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:18:48.965Z"
+      "sampledAt": "2026-12-05T05:20:29.773Z"
     },
     "basic-attention-token": {
       "chain": "eth",
       "address": "0x0d8775f648430679a709e98d2b0cb6250d2887ef",
       "source": "blockscout",
       "supplyCoverage": 1,
-      "top10Pct": 27.9,
+      "top10Pct": 28,
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 2,
-      "rawTop10Pct": 40.6,
+      "rawTop10Pct": 40.5,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 4,
-      "holdersSampled": 67,
+      "holdersSampled": 66,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:20:08.495Z"
+      "sampledAt": "2026-12-05T05:21:09.116Z"
     },
     "humanity": {
       "chain": "eth",
@@ -1277,7 +1277,7 @@
       "excludedFromTop10": 0,
       "holdersSampled": 95,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:19:16.732Z"
+      "sampledAt": "2026-12-05T05:20:42.887Z"
     },
     "ribbita-by-virtuals": {
       "chain": "base",
@@ -1299,7 +1299,7 @@
       "address": "0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b",
       "source": "blockscout",
       "supplyCoverage": 1,
-      "top10Pct": 10.7,
+      "top10Pct": 10.8,
       "flagged": false,
       "neverFlag": true,
       "contractsInTop10": 0,
@@ -1307,26 +1307,26 @@
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 6,
-      "holdersSampled": 72,
+      "holdersSampled": 73,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:17:42.568Z"
+      "sampledAt": "2026-12-05T05:20:05.475Z"
     },
     "shuffle-2": {
       "chain": "eth",
       "address": "0x8881562783028f5c1bcb985d2283d5e170d88888",
       "source": "blockscout",
       "supplyCoverage": 1.09,
-      "top10Pct": 85.9,
+      "top10Pct": 85.8,
       "flagged": true,
       "neverFlag": false,
       "contractsInTop10": 1,
-      "rawTop10Pct": 94.6,
+      "rawTop10Pct": 94.5,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 2,
       "holdersSampled": 95,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:22:47.134Z"
+      "sampledAt": "2026-12-05T05:21:45.986Z"
     },
     "manadia": {
       "chain": "bsc",
@@ -1362,13 +1362,13 @@
       "flagged": false,
       "neverFlag": true,
       "contractsInTop10": 2,
-      "rawTop10Pct": 81.4,
+      "rawTop10Pct": 81.5,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 3,
       "holdersSampled": 94,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:19:23.038Z"
+      "sampledAt": "2026-12-05T05:20:46.125Z"
     },
     "genius-3": {
       "chain": "bsc",
@@ -1412,13 +1412,13 @@
       "flagged": false,
       "neverFlag": true,
       "contractsInTop10": 2,
-      "rawTop10Pct": 71.6,
+      "rawTop10Pct": 71.5,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 5,
-      "holdersSampled": 69,
+      "holdersSampled": 68,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:19:50.687Z"
+      "sampledAt": "2026-12-05T05:20:54.416Z"
     },
     "safepal": {
       "chain": "eth",
@@ -1436,7 +1436,7 @@
       "excludedFromTop10": 4,
       "holdersSampled": 89,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:19:20.372Z"
+      "sampledAt": "2026-12-05T05:20:44.531Z"
     },
     "sosovalue": {
       "chain": "eth",
@@ -1453,7 +1453,7 @@
       "excludedFromTop10": 3,
       "holdersSampled": 85,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:23:02.689Z"
+      "sampledAt": "2026-12-05T05:21:53.754Z"
     },
     "nexus-4": {
       "chain": "eth",
@@ -1477,34 +1477,34 @@
       "address": "0xd1d2eb1b1e90b638588728b4130137d262c87cae",
       "source": "blockscout",
       "supplyCoverage": 0.89,
-      "top10Pct": 10.1,
+      "top10Pct": 10.3,
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 0,
-      "rawTop10Pct": 44.3,
+      "rawTop10Pct": 44.4,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 8,
-      "holdersSampled": 52,
+      "holdersSampled": 53,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:20:26.419Z"
+      "sampledAt": "2026-12-05T05:21:14.110Z"
     },
     "golem": {
       "chain": "eth",
       "address": "0x7dd9c5cba05e151c895fde1cf355c9a1d5da6429",
       "source": "blockscout",
       "supplyCoverage": 0.8,
-      "top10Pct": 28.9,
+      "top10Pct": 28.6,
       "flagged": false,
       "neverFlag": true,
       "contractsInTop10": 3,
-      "rawTop10Pct": 58.9,
+      "rawTop10Pct": 58.6,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 4,
       "holdersSampled": 73,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:19:59.912Z"
+      "sampledAt": "2026-12-05T05:21:02.655Z"
     },
     "sentient": {
       "chain": "eth",
@@ -1521,7 +1521,7 @@
       "excludedFromTop10": 0,
       "holdersSampled": 92,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:22:56.245Z"
+      "sampledAt": "2026-12-05T05:21:51.456Z"
     },
     "newton-project": {
       "chain": "bsc",
@@ -1547,13 +1547,13 @@
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 5,
-      "rawTop10Pct": 80,
+      "rawTop10Pct": 80.2,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 5,
       "holdersSampled": 92,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:19:32.236Z"
+      "sampledAt": "2026-12-05T05:20:49.902Z"
     },
     "zksync": {
       "chain": "eth",
@@ -1561,17 +1561,17 @@
       "source": "blockscout",
       "partialSupply": true,
       "supplyCoverage": 0,
-      "top10Pct": 28.7,
+      "top10Pct": 28.6,
       "flagged": false,
       "neverFlag": true,
       "contractsInTop10": 6,
-      "rawTop10Pct": 54.8,
+      "rawTop10Pct": 54.9,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 2,
       "holdersSampled": 97,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:20:16.501Z"
+      "sampledAt": "2026-12-05T05:21:11.360Z"
     },
     "cheems-token": {
       "chain": "bsc",
@@ -1623,17 +1623,17 @@
       "address": "0xbe0ed4138121ecfc5c0e56b40517da27e6c5226b",
       "source": "blockscout",
       "supplyCoverage": 1,
-      "top10Pct": 37.6,
+      "top10Pct": 37.7,
       "flagged": false,
       "neverFlag": true,
       "contractsInTop10": 5,
-      "rawTop10Pct": 75.6,
+      "rawTop10Pct": 75.7,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 3,
       "holdersSampled": 64,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:22:17.617Z"
+      "sampledAt": "2026-12-05T05:21:38.877Z"
     },
     "smilek": {
       "chain": "bsc",
@@ -1660,7 +1660,7 @@
       "excludedFromTop10": 0,
       "holdersSampled": 98,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:20:01.918Z"
+      "sampledAt": "2026-12-05T05:21:05.010Z"
     },
     "instadapp": {
       "chain": "eth",
@@ -1675,9 +1675,9 @@
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 2,
-      "holdersSampled": 83,
+      "holdersSampled": 82,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:22:50.517Z"
+      "sampledAt": "2026-12-05T05:21:47.842Z"
     },
     "quack-ai": {
       "chain": "eth",
@@ -1685,17 +1685,17 @@
       "source": "blockscout",
       "partialSupply": true,
       "supplyCoverage": 0.5,
-      "top10Pct": 91.2,
+      "top10Pct": 91.1,
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 3,
-      "rawTop10Pct": 91.2,
+      "rawTop10Pct": 91.1,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 0,
       "holdersSampled": 99,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:22:53.188Z"
+      "sampledAt": "2026-12-05T05:21:49.499Z"
     },
     "unifai-network": {
       "chain": "bsc",
@@ -1721,13 +1721,13 @@
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 8,
-      "rawTop10Pct": 60.1,
+      "rawTop10Pct": 60.3,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 5,
-      "holdersSampled": 74,
+      "holdersSampled": 75,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:20:52.021Z"
+      "sampledAt": "2026-12-05T05:21:15.803Z"
     },
     "yearn-finance": {
       "chain": "eth",
@@ -1751,17 +1751,17 @@
       "address": "0xa12cc123ba206d4031d1c7f6223d1c2ec249f4f3",
       "source": "blockscout",
       "supplyCoverage": 1,
-      "top10Pct": 92.2,
+      "top10Pct": 92.6,
       "flagged": false,
       "neverFlag": true,
-      "contractsInTop10": 3,
-      "rawTop10Pct": 94.8,
+      "contractsInTop10": 4,
+      "rawTop10Pct": 94.9,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 3,
       "holdersSampled": 74,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:19:45.900Z"
+      "sampledAt": "2026-12-05T05:20:51.803Z"
     },
     "ravedao": {
       "chain": "eth",
@@ -1938,13 +1938,13 @@
       "flagged": false,
       "neverFlag": true,
       "contractsInTop10": 4,
-      "rawTop10Pct": 89.9,
+      "rawTop10Pct": 89.8,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 2,
       "holdersSampled": 95,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:21:42.811Z"
+      "sampledAt": "2026-12-05T05:21:28.671Z"
     },
     "bas": {
       "chain": "bsc",
@@ -2007,17 +2007,17 @@
       "source": "blockscout",
       "partialSupply": true,
       "supplyCoverage": 0.05,
-      "top10Pct": 30.3,
+      "top10Pct": 29.5,
       "flagged": false,
       "neverFlag": false,
-      "contractsInTop10": 2,
-      "rawTop10Pct": 68.2,
+      "contractsInTop10": 3,
+      "rawTop10Pct": 66.5,
       "tier": "daily",
       "flagThreshold": 50,
-      "excludedFromTop10": 4,
+      "excludedFromTop10": 5,
       "holdersSampled": 93,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:21:36.161Z"
+      "sampledAt": "2026-12-05T05:21:26.924Z"
     },
     "river": {
       "chain": "eth",
@@ -2088,17 +2088,17 @@
       "source": "blockscout",
       "partialSupply": true,
       "supplyCoverage": 0.47,
-      "top10Pct": 47.8,
+      "top10Pct": 47.7,
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 0,
-      "rawTop10Pct": 47.8,
+      "rawTop10Pct": 47.7,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 0,
       "holdersSampled": 77,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:20:57.552Z"
+      "sampledAt": "2026-12-05T05:21:17.690Z"
     },
     "chip-2": {
       "chain": "eth",
@@ -2402,17 +2402,17 @@
       "address": "0x8ed97a637a790be1feff5e888d43629dc05408f6",
       "source": "blockscout",
       "supplyCoverage": 1,
-      "top10Pct": 26.3,
+      "top10Pct": 26.5,
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 4,
-      "rawTop10Pct": 42.8,
+      "rawTop10Pct": 42.2,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 7,
       "holdersSampled": 84,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:19:29.078Z"
+      "sampledAt": "2026-12-05T05:20:48.100Z"
     },
     "bio-protocol": {
       "chain": "eth",
@@ -2444,9 +2444,9 @@
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 6,
-      "holdersSampled": 68,
+      "holdersSampled": 69,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:21:15.388Z"
+      "sampledAt": "2026-12-05T05:21:20.611Z"
     },
     "usdu": {
       "chain": "bsc",
@@ -2521,7 +2521,7 @@
       "excludedFromTop10": 1,
       "holdersSampled": 97,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:21:33.017Z"
+      "sampledAt": "2026-12-05T05:21:24.877Z"
     },
     "diem": {
       "chain": "base",
@@ -3095,7 +3095,7 @@
       "excludedFromTop10": 5,
       "holdersSampled": 73,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:14:32.892Z"
+      "sampledAt": "2026-12-05T05:18:45.602Z"
     },
     "cysic": {
       "chain": "bsc",
@@ -3167,7 +3167,7 @@
       "address": "0x99991c6aabba5a096f24f250b73580f5179b9999",
       "source": "blockscout",
       "supplyCoverage": 1,
-      "top10Pct": 12.2,
+      "top10Pct": 12.1,
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 3,
@@ -3175,9 +3175,9 @@
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 4,
-      "holdersSampled": 67,
+      "holdersSampled": 69,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:22:09.062Z"
+      "sampledAt": "2026-12-05T05:21:36.223Z"
     },
     "anvil": {
       "chain": "eth",
@@ -3194,7 +3194,7 @@
       "excludedFromTop10": 0,
       "holdersSampled": 97,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:21:30.422Z"
+      "sampledAt": "2026-12-05T05:21:22.508Z"
     },
     "skyai": {
       "chain": "bsc",
@@ -3323,13 +3323,13 @@
       "flagged": true,
       "neverFlag": false,
       "contractsInTop10": 6,
-      "rawTop10Pct": 73,
+      "rawTop10Pct": 73.1,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 2,
       "holdersSampled": 91,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:23:08.511Z"
+      "sampledAt": "2026-12-05T05:21:56.197Z"
     },
     "unitas": {
       "chain": "eth",
@@ -4863,17 +4863,17 @@
       "source": "blockscout",
       "partialSupply": true,
       "supplyCoverage": 0,
-      "top10Pct": 15.3,
+      "top10Pct": 14.1,
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 3,
-      "rawTop10Pct": 97.9,
+      "rawTop10Pct": 98.1,
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 1,
       "holdersSampled": 97,
       "holdersFetched": 98,
-      "sampledAt": "2026-12-04T05:14:51.773Z"
+      "sampledAt": "2026-12-05T05:18:51.399Z"
     },
     "midas-fasanara-global-open": {
       "chain": "eth",
@@ -5060,7 +5060,7 @@
       "excludedFromTop10": 2,
       "holdersSampled": 78,
       "holdersFetched": 100,
-      "sampledAt": "2026-12-04T05:14:39.899Z"
+      "sampledAt": "2026-12-05T05:18:48.570Z"
     },
     "bifrost": {
       "chain": "eth",
@@ -8224,8 +8224,8 @@
       "address": "0x997e2efbce91d170b00ea402e35a66c887ee1da9",
       "source": "blockscout",
       "partialSupply": true,
-      "supplyCoverage": 0.09,
-      "top10Pct": 39.4,
+      "supplyCoverage": 0.1,
+      "top10Pct": 39.2,
       "flagged": false,
       "neverFlag": false,
       "contractsInTop10": 2,
@@ -8233,9 +8233,9 @@
       "tier": "daily",
       "flagThreshold": 50,
       "excludedFromTop10": 1,
-      "holdersSampled": 25,
-      "holdersFetched": 28,
-      "sampledAt": "2026-12-04T05:14:47.044Z"
+      "holdersSampled": 26,
+      "holdersFetched": 29,
+      "sampledAt": "2026-12-05T05:18:49.637Z"
     },
     "claudia-5": {
       "chain": "eth",
@@ -8998,18 +8998,18 @@
       "address": "0x33fbc08bd84e61e04e51ea0f32885aa77f7d5eca",
       "source": "blockscout",
       "partialSupply": true,
-      "supplyCoverage": 0,
-      "top10Pct": 2,
+      "supplyCoverage": 0.02,
+      "top10Pct": 59.2,
       "flagged": false,
       "neverFlag": false,
-      "contractsInTop10": 2,
+      "contractsInTop10": 3,
       "rawTop10Pct": 100,
       "tier": "extended",
       "flagThreshold": 70,
       "excludedFromTop10": 1,
-      "holdersSampled": 13,
-      "holdersFetched": 14,
-      "sampledAt": "2026-11-24T05:31:46.267Z"
+      "holdersSampled": 19,
+      "holdersFetched": 20,
+      "sampledAt": "2026-12-05T05:22:02.860Z"
     },
     "non-playable-shiba": {
       "chain": "eth",
