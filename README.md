@@ -6,10 +6,10 @@ On-chain **holder-concentration** measurements and **contract-permission** data
 for cryptocurrency tokens, published as plain JSON under CC BY 4.0.
 
 <!-- STATS:START -->
-Snapshot `2026-12-11` — 2,081 assets scored · 556 with an
-on-chain holder measurement (97 taken on the snapshot date) · 526 with
-wallet-level correction evidence · 439 with at least one contract permission reported
-(554 contracts queried).
+Snapshot `2026-12-12` — 2,087 assets scored · 558 with an
+on-chain holder measurement (87 taken on the snapshot date) · 528 with
+wallet-level correction evidence · 443 with at least one contract permission reported
+(558 contracts queried).
 <!-- STATS:END -->
 
 ## What this adds
