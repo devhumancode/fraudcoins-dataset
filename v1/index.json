@@ -1,8 +1,8 @@
 {
   "name": "FraudCoins public dataset",
   "version": "v1",
-  "generatedAt": "2026-12-12T06:04:34.921Z",
-  "day": "2026-12-12",
+  "generatedAt": "2026-12-13T06:55:46.081Z",
+  "day": "2026-12-13",
   "documentation": "https://fraudcoins.com/data/",
   "methodology": "https://fraudcoins.com/methodology/",
   "licence": {
@@ -41,12 +41,12 @@
     {
       "url": "https://fraudcoins.com/history.json",
       "title": "Concentration history",
-      "description": "Dated concentration series per coin, up to 180 points."
+      "description": "Dated concentration series per coin, up to 180 points. Consecutive values may repeat."
     },
     {
       "url": "https://fraudcoins.com/alerts.json",
       "title": "Recent flags",
-      "description": "Concentration events by day. Most entries are kind \"first-measured\" (the asset was measured for the first time and was already above the threshold); \"crossed\" means it moved across the threshold between two measurements."
+      "description": "Concentration events by day. Each direction retains up to 30 event dates. Initial flags are kind \"first-measured\" (the asset was measured for the first time and was already above the threshold); \"crossed\" means it moved across the threshold between two measurements."
     },
     {
       "url": "https://fraudcoins.com/coins-index.json",

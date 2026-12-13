@@ -6,8 +6,8 @@ On-chain **holder-concentration** measurements and **contract-permission** data
 for cryptocurrency tokens, published as plain JSON under CC BY 4.0.
 
 <!-- STATS:START -->
-Snapshot `2026-12-12` — 2,087 assets scored · 558 with an
-on-chain holder measurement (87 taken on the snapshot date) · 528 with
+Snapshot `2026-12-13` — 2,088 assets scored · 558 with an
+on-chain holder measurement (0 taken on the snapshot date) · 528 with
 wallet-level correction evidence · 443 with at least one contract permission reported
 (558 contracts queried).
 <!-- STATS:END -->
@@ -21,10 +21,14 @@ are very different things. An exchange wallet is custodied for thousands of
 people and a burned balance is gone for good, while a treasury or vesting
 contract is very much someone's to release later.
 
-This dataset classifies each of the ten largest holders first, publishes the
-share held by **private wallets only**, and — the part that makes it checkable —
-**names each wallet set aside, with its classification and stake**, so the
-correction can be verified on a block explorer rather than taken on trust.
+We classify addresses before selecting the ten largest remaining holders.
+Compare the raw and adjusted shares, then check the available exclusions by
+address, classification and stake on a block explorer. Unlabelled custodians
+can remain in the adjusted group.
+
+[Explore the dataset](https://fraudcoins.com/data/) ·
+[Check a contract](https://fraudcoins.com/check/) ·
+[See wallet corrections](https://fraudcoins.com/corrections/)
 
 ```
 v1/concentration.json         raw vs corrected top-10 share per token
@@ -37,12 +41,11 @@ v1/alerts.json                concentration events by day (see note below)
 v1/index.json                 discovery document: endpoints, licence, cadence
 ```
 
-**Reading `alerts.json` correctly:** most entries carry `kind: "first-measured"`
-— the asset was measured for the first time and was already above the threshold.
-Only `kind: "crossed"` means it moved across the threshold between two
-measurements. In the current snapshot that is 95 vs 6. Reading a
-`first-measured` entry as "this project newly deteriorated on this date" would
-be wrong, and it names real projects, so the distinction matters.
+**Reading `alerts.json` correctly** — In `days`, `first-measured` means the first
+reading was already above the threshold. Only `crossed` records an observed
+upward crossing between measurements. The separate `cleared` group records
+downward crossings. Each group retains its latest 30 event dates, which can
+span different periods. Count events by kind within each group.
 
 `index.json`, `excluded-holders.json` and `contract-permissions.json` are also
 served live at `https://fraudcoins.com/dataset/v1/`; the other five sit at the
@@ -53,18 +56,24 @@ no rate limit.
 ## Four conventions that matter more than the field list
 
 1. **`null` means no measurement — never a clean result.** An unreported
-   contract permission is *unknown*, not *absent*. 45 of the 188 queried
-   contracts returned no permission fields at all.
-2. **A flat interval in `history.json` means no change was observed, not that no
-   measurement occurred.** Consecutive identical readings are not re-emitted.
-   Each point is a reading whose value differed from the one before it.
-3. **The date field differs per file**: `sampledAt` in `concentration.json`,
-   `asOf` in `scores.json`, `measuredAt` in `contract-permissions.json`. Read it
-   rather than assuming a figure is current.
+   contract permission is *unknown*, not *absent*. Count only boolean values in
+   `fieldGroups.ownerPrivileges` when checking permission coverage. A contract
+   may report structural fields alone.
+2. **History can repeat a value.** Consecutive points in `history.json` may
+   show the same percentage. A missing date has no published point. Do not
+   infer an unchanged reading or a crossing on that date.
+3. **Use the measurement date.** Read `sampledAt` in `concentration.json` and
+   `measuredAt` in `contract-permissions.json`. In `scores.json`, `asOf` uses
+   the last holder scan, falling back to the market date or registry day.
 4. **Flag thresholds are per tier, defined in `concentration.json`'s `tiers`
    array** — 50% for assets above 50 million USD market cap, 70% for the rotated
    10–50 million USD tier where high concentration is close to ordinary. A flag also
-   requires at least 50 holder records.
+   requires at least 50 holders after exclusions. Contract-only readings
+   (`partialSupply`) and reviewed exceptions (`neverFlag`) cannot trigger it.
+   In `concentration.json`, `flagged` describes the measurement date. In
+   `scores.json`, a current flag also requires a reading no older than 14 UTC
+   days (45 for the extended tier). An expired flag is not a recovery. The
+   homepage lists composite scores of 40 or more, a separate criterion.
 
 ## Coverage is uneven, on purpose
 
